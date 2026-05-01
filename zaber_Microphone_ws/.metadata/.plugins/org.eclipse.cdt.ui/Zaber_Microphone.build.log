@@ -1,0 +1,10 @@
+15:45:33 **** Incremental Build of configuration Debug for project Zaber_Microphone ****
+make -j16 all 
+arm-none-eabi-size  Zaber_Microphone.elf 
+   text	   data	    bss	    dec	    hex	filename
+  36044	    480	  10360	  46884	   b724	Zaber_Microphone.elf
+Finished building: Zaber_Microphone.size.stdout
+ 
+
+15:45:37 Build Finished. 0 errors, 0 warnings. (took 3s.340ms)
+
